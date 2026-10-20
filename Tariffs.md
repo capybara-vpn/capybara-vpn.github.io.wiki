@@ -20,4 +20,4 @@
 - Один тариф работает на телефоне, ноутбуке, планшете, ТВ и роутере.
 - Возврат — по правилам сервиса, через поддержку в Telegram.
 
-Выбрать: [capybara-vpn.github.io](https://capybara-vpn.github.io/#pricing)
+Выбрать: [capybaravpn.top](https://capybaravpn.top/#pricing)

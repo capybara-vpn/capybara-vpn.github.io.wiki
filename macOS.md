@@ -4,7 +4,7 @@ MacBook или iMac — пять минут, всё в привычном сти
 
 ## Шаги
 
-1. Откройте **[capybara-vpn.github.io](https://capybara-vpn.github.io/)** в Safari или Chrome.
+1. Откройте **[capybaravpn.top](https://capybaravpn.top/)** в Safari или Chrome.
 2. Нажмите **«Открыть в Telegram»** (или «Открыть в браузере»).
 3. Выберите устройство **macOS** и заберите пробную подписку: **1 день бесплатно, карта не нужна**.
 4. Поставьте приложение по короткой инструкции и выберите локацию из 38.
@@ -16,4 +16,4 @@ MacBook или iMac — пять минут, всё в привычном сти
 - Один тариф работает и на Mac, и на iPhone, и на остальных устройствах.
 - Понравилось за пробный день — берите 90 дней за 672 ₽ или 180 дней за 1195 ₽.
 
-Начать: [capybara-vpn.github.io](https://capybara-vpn.github.io/)
+Начать: [capybaravpn.top](https://capybaravpn.top/)
